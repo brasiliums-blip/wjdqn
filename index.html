@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Gov Shortcut</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0B5FFF"/>
+</head>
+<body>
+  <header>
+    <h1>빠른 민원(예시)</h1>
+    <p class="sub">자주 쓰는 정부24 페이지 바로가기</p>
+  </header>
+
+  <main id="grid">
+    <button class="card" data-url="https://www.gov.kr/">
+      <div class="title">정부24 메인</div>
+      <div class="desc">정부 서비스 포털</div>
+    </button>
+
+    <button class="card" data-url="https://www.gov.kr/portal/main">
+      <div class="title">주민등록등본(예시)</div>
+      <div class="desc">등본 발급 페이지로 이동</div>
+    </button>
+  </main>
+
+  <footer>
+    <small>안내: 로그인/비밀번호 자동 입력은 하지 않습니다. 보안을 지켜주세요.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
